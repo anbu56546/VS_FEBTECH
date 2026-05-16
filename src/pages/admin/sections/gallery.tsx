@@ -1,16 +1,4 @@
 import { useEffect, useMemo, useState } from "react";
-
-import {
-  useGetGallery,
-  useGetGalleryCategories,
-  useCreateGalleryItem,
-  useUpdateGalleryItem,
-  useDeleteGalleryItem,
-  getGetGalleryQueryKey,
-} from "@workspace/api-client-react";
-
-import type { GalleryItem } from "@workspace/api-client-react";
-
 import { useQueryClient } from "@tanstack/react-query";
 
 import { useToast } from "@/hooks/use-toast";
